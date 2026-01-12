@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- WASAPI Audio Capture (Windows only at runtime) -->
+        <PackageReference Include="NAudio" Version="2.2.1" />
+
+        <!-- Pure C# Opus Encoder/Decoder -->
+        <PackageReference Include="Concentus" Version="2.2.0" />
+
+        <!-- Hosting and DI -->
+        <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+
+        <!-- JSON serialization for discovery -->
+        <PackageReference Include="System.Text.Json" Version="8.0.5" />
+    </ItemGroup>
+
+</Project>

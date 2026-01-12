@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.audiosend.receiver.app-mergeDebugResources-34:/layout/activity_main.xml",
+        "source": "com.audiosend.receiver.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.audiosend.receiver.app-mergeDebugResources-34:/layout/item_server.xml",
+        "source": "com.audiosend.receiver.app-main-37:/layout/item_server.xml"
+    }
+]
